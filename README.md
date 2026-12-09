@@ -11,19 +11,12 @@
 
 This repository contains the code developed during my Master's thesis at Ruhr University Bochum.
 
-The thesis investigates threshold-based and aperture-based image cleaning using simulated gamma-ray and proton-induced air showers alongside PANOSETI observational data. The work includes detector response modelling, Cherenkov signal retention, background noise rejection, Hillas parameter analysis and a comparison of simulation and observational data. The influence of different cleaning configurations on angular resolution and effective area is also investigated.
-
-## Repository Contents
-
-- `01_Event_Processing/` – C++/ROOT scripts for simulated and observational data.
-- `02_Stereoscopic_Reconstruction/` – C++/ROOT scripts for stereoscopic event reconstruction.
-- `03_Data_Analysis/` – Jupyter notebook containing the analysis and plots.
-- `04_Thesis/` – Master's thesis.
+The thesis investigates threshold-based and aperture-based image cleaning methods using simulated gamma-ray and proton-induced air showers alongside PANOSETI observational data. The analysis focuses on detector response modelling, Cherenkov signal retention, background noise rejection and the influence of image cleaning on gamma-ray reconstruction.
 
 ## Thesis and Code
 
 - [Master's Thesis (PDF)](04_Thesis/Master_thesis_Swatti_Swatti.pdf)
-- [Jupyter Notebook](03_Data_Analysis/Master_Thesis_Analysis.ipynb)
+- [Jupyter Notebook – Analysis and Results](03_Data_Analysis/Master_Thesis_Analysis.ipynb)
 
 ## Data Availability
 
