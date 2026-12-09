@@ -1,0 +1,2 @@
+*.C linguist-language=C++
+*.ipynb linguist-language=Jupyter-Notebook linguist-detectable=true linguist-generated=false
