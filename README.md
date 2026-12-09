@@ -1,20 +1,41 @@
-# PANOSETI Image Cleaning
+# Exploring Image Cleaning Algorithms for Gamma-Ray Reconstruction with the PANOSETI Telescopes
 
-This repository contains the different versions of the ROOT macro used for my Master's thesis:
+### Master's Thesis – M.Sc. Physics (Astrophysics)
 
-**Exploring Image Cleaning Algorithms for Gamma-Ray Reconstruction with the PANOSETI Telescopes**
+**Institution:** Ruhr University Bochum, Germany  
+**Supervisor:** Dr. Elisa Pueschel  
+**Year:** 2026
 
-## Code versions
+## Research Overview
 
-- Original proton simulation with fixed peToADU = 16
-- Pixel-dependent peToADU = 13.5 ± 1
-- Pixel-dependent peToADU = 9.8 ± 1.3
+This project investigates image cleaning algorithms for gamma-ray reconstruction with the PANOSETI telescopes. Simulated gamma-ray and proton-induced air showers alongside PANOSETI observational data are used to evaluate the performance of different image cleaning configurations.
 
-## Purpose
+## Research Objectives
 
-The code is used to compare simulated proton events with real PANOSETI data by studying:
+- Modelling the detector response and night sky background (NSB).
+- Investigating threshold-based and aperture-based image cleaning.
+- Evaluating Cherenkov signal retention and background noise rejection.
+- Comparing Monte Carlo simulations with observational data.
+- Investigating the influence of image cleaning on gamma/hadron image characteristics.
+- Evaluating stereoscopic reconstruction, angular resolution and effective area.
 
-- Image cleaning
-- Pixel charge distributions
-- Hillas image parameters
-- Different ADU/p.e. conversion models
+## Technical Skills and Tools
+
+- Python
+- C++
+- CERN ROOT
+- NumPy, Pandas, SciPy and Matplotlib
+- Jupyter Notebook
+- Monte Carlo data analysis
+- High-performance computing (HPC)
+- SLURM
+- Scientific visualisation
+- Statistical data analysis
+
+## Master's Thesis
+
+The thesis and accompanying analysis code document the methodology and scientific findings of this research.
+
+## Data Availability
+
+Access to the original simulation and observational datasets is subject to collaboration permissions.
