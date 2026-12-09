@@ -1,50 +1,29 @@
 # Exploring Image Cleaning Algorithms for Gamma-Ray Reconstruction with the PANOSETI Telescopes
 
-### Master's Thesis | M.Sc. Physics (Astrophysics)
+**Master's Thesis – M.Sc. Physics (Astrophysics)**
 
 **Author:** Swatti Swatti  
 **Institution:** Ruhr University Bochum, Germany  
 **Supervisor:** Dr. Elisa Pueschel  
 **Year:** 2026
 
-## Research Overview
+## About
 
-Image cleaning is an essential step in the reconstruction of atmospheric Cherenkov events, particularly for telescopes with relatively large angular pixels, such as PANOSETI.
+This repository contains the code developed during my Master's thesis at Ruhr University Bochum.
 
-This thesis investigates threshold-based and aperture-based image cleaning methods using simulated gamma-ray and proton-induced air showers alongside PANOSETI observational data. The analysis focuses on improving the modelling of the detector response, suppressing background noise while preserving Cherenkov signals, and investigating the influence of image cleaning on gamma-ray event reconstruction.
+The thesis investigates threshold-based and aperture-based image cleaning using simulated gamma-ray and proton-induced air showers alongside PANOSETI observational data. The work includes detector response modelling, Cherenkov signal retention, background noise rejection, Hillas parameter analysis and a comparison of simulation and observational data. The influence of different cleaning configurations on angular resolution and effective area is also investigated.
 
-## Research Areas
+## Repository Contents
 
-- Detector response modelling, including pedestal fluctuations and photoelectron-to-ADU conversion.
-- Threshold-based and aperture-based image cleaning.
-- Cherenkov signal retention and background noise rejection.
-- Hillas parameter distributions with and without night sky background (NSB).
-- Influence of image cleaning on gamma/hadron image characteristics.
-- Comparison of Monte Carlo simulations with observational data.
-- Stereoscopic reconstruction, angular resolution and effective area.
+- `01_Event_Processing/` – C++/ROOT scripts for simulated and observational data.
+- `02_Stereoscopic_Reconstruction/` – C++/ROOT scripts for stereoscopic event reconstruction.
+- `03_Data_Analysis/` – Jupyter notebook containing the analysis and plots.
+- `04_Thesis/` – Master's thesis.
 
-## Repository Structure
-
-| Directory | Description |
-|---|---|
-| `01_Event_Processing/` | C++/ROOT routines for processing simulated and observational data and applying image cleaning algorithms. |
-| `02_Stereoscopic_Reconstruction/` | Event reconstruction routines for simulated gamma-ray and proton-induced air showers. |
-| `03_Data_Analysis/` | Consolidated Jupyter notebook containing scientific analysis, statistical comparisons and resulting figures. |
-| `04_Thesis/` | Master's thesis manuscript. |
-
-## Thesis and Analysis
+## Thesis and Code
 
 - [Master's Thesis (PDF)](04_Thesis/Master_thesis_Swatti_Swatti.pdf)
-- [Jupyter Notebook – Analysis and Results](03_Data_Analysis/Master_Thesis_Analysis.ipynb)
-
-The Jupyter notebook includes the saved plots and analysis outputs, allowing the results to be viewed directly without executing the code.
-
-## Software and Computational Tools
-
-- **Programming:** Python, C++
-- **Scientific libraries:** CERN ROOT, NumPy, Pandas, SciPy, Matplotlib, Astropy
-- **Analysis environment:** Jupyter Notebook
-- **Computational environment:** Linux, high-performance computing (HPC), SLURM
+- [Jupyter Notebook](03_Data_Analysis/Master_Thesis_Analysis.ipynb)
 
 ## Data Availability
 
